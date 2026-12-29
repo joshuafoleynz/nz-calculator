@@ -1,16 +1,10 @@
 # NZ Calculator 🔢
 
-### Codebase
-This repo includes:
-* a single, simple API endpoint (`/api/v1/fruits`)
-* a single React component (`<App />`)
-* an example database module (`server/db/fruits.js`)
-* an API client module (`client/apis/fruits.js`)
-* configuration for Vitest and testing library
-* configuration for server-side debugging in VS Code
-* configuration for preprocessing Sass
+A lightweight New Zealand-based calculator app.
 
-### Installation
+Enter gross income and see where your pay will split. 
+
+## Installation
 ```
 git clone [your-project-ssh-address]
 cd [your-project-name]
@@ -18,6 +12,32 @@ npm install
 npm run dev
 ```
 
-### Development Servers
+## Development Servers
 - Server: [http://localhost:3000](http://localhost:3000) 
 - Client: [http://localhost:5173](http://localhost:5173)
+
+## Features
+- [ ] Enter gross pay
+- [ ] Select pay frequency
+- [ ] Calculate PAYE
+- [ ] Calculate KiwiSaver 
+- [ ] Calculate student loan 
+- [ ] Return estimated take-home pay
+
+## Roadmap 
+- [ ] Build basic homepage
+- [ ] Create calculator interface
+- [ ] Add PAYE option
+- [ ] Add KiwiSaver option
+- [ ] Add student loan option
+- [ ] Make desktop and mobile versions responsive
+- [ ] Deploy 
+
+## Tech Stack
+- React
+- TypeScript
+- Vite
+- Tailwind
+
+## Disclaimer
+This is an independent personal project. Calculations are estimates for general informational purposes and should be verified against official Inland Revenue information.
